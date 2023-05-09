@@ -7,7 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home:-Introduction.md",
+      "Home.md",
       "Home:-Getting-Started.md",
       "Home:-Clash-as-a-Service.md",
       "Home:-Frequently-Asked-Questions.md",

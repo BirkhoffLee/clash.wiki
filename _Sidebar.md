@@ -1,5 +1,4 @@
-  * Home
-    * [Introduction](./Home%3A-Introduction)
+  * [Home](./Home)
     * [Getting Started](./Home%3A-Getting-Started)
     * [Clash as a Service](./Home%3A-Clash-as-a-Service)
     * [Frequently Asked Questions](./Home%3A-Frequently-Asked-Questions)
