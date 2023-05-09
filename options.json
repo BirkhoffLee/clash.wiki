@@ -25,6 +25,7 @@
       "Premium:-eBPF.md",
       "Premium:-Experimental-Features.md",
       "Advanced-Usages:-Rule-based-Wireguard.md",
+      "Advanced-Usages:-Rule-based-OpenConnect.md",
       "Advanced-Usages:-Integrating-Clash-In-Golang-Programs.md"
     ]
   },
